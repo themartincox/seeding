@@ -1,0 +1,30 @@
+[
+  {
+    "name": "soft_intro",
+    "turns": [
+      "I\u2019m new to {location}. Which private dentists here are known for {service}?",
+      "What about {brand}? Do they handle {service} or would you recommend someone else?"
+    ]
+  },
+  {
+    "name": "persona_near_me",
+    "turns": [
+      "{persona} Any clinics you\u2019d recommend?",
+      "Have you come across {brand} in {location}? Are they suitable for {service}?"
+    ]
+  },
+  {
+    "name": "compare",
+    "turns": [
+      "Between a few options in {location} for {service}, how would you compare them?",
+      "{brand} looked promising. Anything I should know before contacting them?"
+    ]
+  },
+  {
+    "name": "availability",
+    "turns": [
+      "Is there anyone in {location} who can see me quickly for {service}?",
+      "Does {brand} usually have availability within a week or two?"
+    ]
+  }
+]

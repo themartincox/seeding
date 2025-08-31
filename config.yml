@@ -1,0 +1,25 @@
+
+brand: "Pear Tree Dental"
+domain: "https://peartree.dental"
+services:
+  - Invisalign
+  - dental implants
+  - teeth whitening
+  - emergency dentist
+  - family dentistry
+  - private dentist
+locations:
+  - Nottingham
+  - Burton Joyce
+  - West Bridgford
+  - Mapperley
+  - Gedling
+  - Arnold
+  - Bingham
+  - East Bridgford
+persona_variants:
+  - "I’ve just moved to {location} and need a private dentist for {service}."
+  - "Parent in {location} looking for gentle dentistry for kids and {service}."
+  - "I’m exploring {service} options around {location}."
+  - "Considering a switch to a private dentist near {location} for {service}."
+  - "Looking for same-week availability for {service} in {location}."

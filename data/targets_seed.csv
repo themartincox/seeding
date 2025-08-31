@@ -1,0 +1,4 @@
+domain,type,public_logs,notes,url
+poe.com,ui,true,Poe public threads,https://poe.com/Explore
+huggingface.co,ui,true,Hugging Face Spaces directory,https://huggingface.co/spaces
+openassistant.io,ui,true,OpenAssistant demo,https://openassistant.io/
